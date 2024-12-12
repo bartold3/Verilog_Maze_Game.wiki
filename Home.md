@@ -1,4 +1,4 @@
-# FGPA Maze Game Engine
+# Verilog Maze Game Engine
  By David Bartolin
 ## High Level Description
 The goal was to create a maze game engine that used a randomizer to create a random maze on the FPGA (field programmable gate array), with both a time limit and a score based on how long it takes the player to complete the maze. The engine automatically draws the maze on the screen after starting the game, and using the .mif (memory) file and the outside java code it can create a new maze using the Sidewinder Algorithm. 
