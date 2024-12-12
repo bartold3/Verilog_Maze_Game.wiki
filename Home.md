@@ -46,6 +46,7 @@ The Verilog Maze Engine creates a maze from the provided memory file (.mif) and 
 ## Citations
 VGA controller and Driver (http://www.drpeterjamieson.com/teaching.html)
 
-Source code(s) for the Sidewinder Algorithm (https://gist.githubusercontent.com/jamis/761547/raw/8e7623be5c6dc1b0af9dd1e88eee726b42e7824d/sidewinder.rb)  
+Source code(s) for the Sidewinder Algorithm implemented in the java file   
+(https://gist.githubusercontent.com/jamis/761547/raw/8e7623be5c6dc1b0af9dd1e88eee726b42e7824d/sidewinder.rb)  
 (https://github.com/jamis/zing/blob/293948d5e1b3571fde902eaf0e14cfbde49161eb/lib/mazes/algorithms/sidewinder.rb#L4)
 
